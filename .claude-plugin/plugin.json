@@ -1,0 +1,10 @@
+{
+  "name": "ai-setter",
+  "version": "1.0.0",
+  "description": "Build, test and run an AI setter that answers DMs, texts and emails and books calls on your calendar.",
+  "author": {
+    "name": "Freed by AI",
+    "email": "othman@freedbyai.com"
+  },
+  "license": "MIT"
+}

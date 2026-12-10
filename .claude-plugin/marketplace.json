@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-setter",
+  "description": "An AI appointment setter skill for Claude Code. It answers leads in chat and books real sales calls.",
+  "owner": {
+    "name": "Freed by AI",
+    "email": "othman@freedbyai.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-setter",
+      "description": "Build, test and run an AI setter that answers DMs, texts and emails and books calls on your calendar.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

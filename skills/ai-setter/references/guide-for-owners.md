@@ -1,4 +1,4 @@
-> Plain-language guide for owners and installers (from the Dec 5 setter kit). Where it differs from SKILL.md, SKILL.md wins.
+> Plain-language guide for owners and installers. Where it differs from SKILL.md, SKILL.md wins.
 
 # AI Setter Guide
 
@@ -181,7 +181,7 @@ One page. Only true facts. The bot is not allowed to say anything that isn't on 
 - Your exact text consent line
 
 ### Step 2. Fill in the prompt
-Use `ai-setter/references/prompt-template.md` from this kit. Fill every [BRACKET] with your facts file.
+Use `references/prompt-template.md` from this skill. Fill every [BRACKET] with your facts file.
 
 ### Step 3. Give the bot context
 This is the most important part. Every time it replies, send it a CONTEXT note with:
@@ -266,9 +266,9 @@ Connect it to real messages. It writes replies and saves them, but sends nothing
 
 ## Part 8. Install the skill
 
-The kit has a Claude Code skill that walks you through all of this and helps you build it.
+This skill walks you through all of this in Claude Code and helps you build it.
 
-1. Copy the `ai-setter` folder into `~/.claude/skills/` on your computer.
+1. Install it (see the README): add it as a Claude Code plugin, or copy the `ai-setter` folder into `~/.claude/skills/`.
 2. Open Claude Code and say: "Use the ai-setter skill. Let's set up my AI setter."
 3. It asks you the onboarding questions one at a time, writes your facts file and your prompt, then helps you build, test and go live.
 

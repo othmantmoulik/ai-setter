@@ -28,14 +28,14 @@ This skill is the same for every business. It holds the method, the defaults and
 - `references/confirm-move-waitlist.md`: the confirm, move and waitlist build, and the channel table.
 - `references/other-crms-and-whatsapp.md`: setups that are not on GoHighLevel (Pipedrive, WhatsApp lines, score routing, backlog and form-abandon flows).
 - `references/draft-mode.md`: the setter drafts, a person sends, from a review inbox.
-- Cole Gordon's full STA course: the `cole-*` skills in this plugin (`cole-setter-call`, `cole-show-rates`, `cole-follow-up`, `cole-library`).
+- Cole Gordon's STA course is the source of the conversation method. It is not included here; the parts the setter needs are in this file.
 
 ## 1. Where a setter goes
 
 - **Buttons open, AI takes over the moment a person types.** In one live test, tap questions got 84 to 97% of people to answer, typed questions 27%. Open with buttons or a short human line that fits the moment (story mention = thank you). Never DM random commenters.
 - **Good places, best first:** free-text DMs nobody answered, replies to booking confirmations, typed answers inside button flows, every DM channel the business has, then the owner's own DMs.
 - **Every inbound text reaches the setter**, with context: who they are (lead, booked prospect, client), their upcoming bookings on every calendar, and the recent thread. Clients get a short service tone, never the sales script. Where the business has SMS, the setter is on SMS too.
-- **Speed to lead (2026-12-10).** A new form, quiz or application lead gets a first text or DM within 5 minutes, any hour (quiet hours don't apply: they just reached out). Short, names where they came from, one easy question. Cole: "by far the number one most important KPI".
+- **Speed to lead.** A new form, quiz or application lead gets a first text or DM within 5 minutes, any hour (quiet hours don't apply: they just reached out). Short, names where they came from, one easy question. Cole: "by far the number one most important KPI".
 - **Channel per message.** IG/FB DM only within 24 h of the lead's last message (send under 23.5 h). WhatsApp free text only within 24 h, then a Meta-approved template. SMS only with consent and a registered number (US A2P 10DLC). Email always as the fallback, with one-tap buttons. One message per step, on the first channel that works. **Quiet hours 9 PM to 7:30 AM lead time** for every message we start: nudges, refills, win-backs, follow-ups, bumps. A reply to a lead who just wrote, speed to lead, and the confirmation right after they book go out any hour. Full table: `references/confirm-move-waitlist.md`.
 - **Voicemail drop and missed-call text-back** are allowed channels where the business turns them on (business file). Same persona name as the texts.
 
@@ -100,7 +100,7 @@ One idea per message, 1 to 3 short messages per reply, one question per reply. S
 - **The 8-hour text asks what they want to cover:** "What do you want to make sure we cover? I'll pass it on." The answer goes in the pre-call brief.
 - **One pre-call homework ask, tailored:** "will you watch this before the call?" One thing, never five. Cole: "send them guys one thing".
 - **Confirmation page** where a booking goes through a page: a 90-second "how" video, an Add to Calendar button, and the one pre-call video.
-- **Unconfirmed calls: keep or release (business choice, test running).** Cole says never cancel unconfirmed calls ("we'd rather have a BOOKING, than nothing"). Release means a quiet cancel at 8 PM the night before if no YES (never under 3 h before; same-day and late bookings are never released; any real reply that isn't YES holds the call). A live business saw confirmed and qualified leads show 75%, but cancels jumped to 68% in a week when release, auto-cancel of non-fits and a stricter fit rule all ran together. **Default for a new business: keep, with bumps,** until the split test (keep vs release, odd vs even contact ids, 2 weeks) reports. Write the choice in the business file.
+- **Unconfirmed calls: keep or release (business choice).** Cole says never cancel unconfirmed calls ("we'd rather have a BOOKING, than nothing"). Release means a quiet cancel at 8 PM the night before if no YES (never under 3 h before; same-day and late bookings are never released; any real reply that isn't YES holds the call). A live business saw confirmed and qualified leads show 75%, but cancels jumped to 68% in a week when release, auto-cancel of non-fits and a stricter fit rule all ran together. **Default for a new business: keep, with bumps,** until the split test (keep vs release, odd vs even contact ids, 2 weeks) reports. Write the choice in the business file.
 - **Only real messages count as a reply:** SMS, DM, WhatsApp, live chat or email. Never a CRM activity row (GoHighLevel `TYPE_ACTIVITY_*`), or it holds the call forever and stops the confirm texts.
 - **Check do-not-disturb per channel before every nudge,** not only the contact-wide flag. STOP on one channel stops that channel.
 - **A text of just "cancel" is an opt-out.** The FCC's consent rule (in effect April 2025) lists "cancel" with "stop", "quit", "end", "revoke", "opt out" and "unsubscribe", and GoHighLevel turns on do-not-disturb by itself when a lead texts "Cancel". Treat it as STOP. A lead who wants to cancel a call usually writes more ("cancel my call"); that is a call cancel, not an opt-out.
@@ -144,14 +144,14 @@ One idea per message, 1 to 3 short messages per reply, one question per reply. S
 ## 6. Handoff and alerts
 
 - **Handoff = tag + note,** and the bot stops for that chat for good. Never a CRM task as an alert ("we dont do tasks").
-- **Alerts go to the business's Slack channel and a CRM note on the lead** (2026-12-10). The note opens the lead so a person can reply from the app. Only a safety handoff texts the owner's own phone. Every handoff must reach a person some way.
+- **Alerts go to the business's Slack channel and a CRM note on the lead.** The note opens the lead so a person can reply from the app. Only a safety handoff texts the owner's own phone. Every handoff must reach a person some way.
 - **"Scam":** a lead who calls us a scam is blocked from all communication for good: no reply, the setter stops, do-not-disturb on every channel (SMS, email, DMs, WhatsApp, calls), every automation for that contact stops, tag the contact (e.g. `blocked-scam`), one FYI note to the alert channel. Where the business runs its own pages, forms or chat (for example on Cloudflare) and has the lead's IP address, block that IP there too. DMs and texts carry no IP, so the block there is the contact itself. **Exception: a paying customer** is never blocked; hand off to a person.
 - **"Cancel":** a text of just "cancel" is an opt-out (see section 4). A lead cancelling a call gets offered a new time once, then the setter cancels it in the chat (section 3). A lead cancelling the program, or asking for a refund, goes to a person, unless the business file's refund and escalation rules say how the setter answers first.
 - **Always hand off:** a program cancel or refund request (after any first reply the business file allows), a lead who asks for a person twice; account or payment issues; business pitches (or stay silent, per business file); distress (be kind, give a crisis line); medical or legal questions beyond the facts file; booking that keeps failing.
 - **Human reply time:** a hot lead or a handoff gets a person within 15 minutes during the business's working hours. The setter can't fix a lead a human leaves waiting.
 - **Human takeover pauses the bot:** a team member's hand-typed message pauses it 2 hours, then it answers again if the lead writes.
 - **Draft mode (business choice):** the setter drafts and a person sends or edits from a review inbox. This is how a business that wants a person in the loop starts, instead of limiting the setter to certain hours, and it stays on for high-risk channels. Edits are logged and reviewed weekly before the channel goes autonomous. How to build it: `references/draft-mode.md`.
-- **Pre-call brief (every setter, 2026-12-10).** Once a call is set, the setter writes a short note: goal in their words, the gap, the main objection, why now, and what they want to cover. It goes to the CRM note on the lead and the business's alert channel (Slack), and is updated after the 8-hour "what do you want to cover?" answer. The closer opens from it.
+- **Pre-call brief (every setter).** Once a call is set, the setter writes a short note: goal in their words, the gap, the main objection, why now, and what they want to cover. It goes to the CRM note on the lead and the business's alert channel (Slack), and is updated after the 8-hour "what do you want to cover?" answer. The closer opens from it.
 
 ## 7. Build checklist (every new setter)
 
@@ -231,6 +231,6 @@ One idea per message, 1 to 3 short messages per reply, one question per reply. S
 ## 11. Keeping it standard
 
 - **Business lessons** go into that business's file, dated, with the number that proved it.
-- **Promote to core** when a lesson would help every business, or when it worked in two businesses. Write it here without names, add a dated line to the repo's `CHANGELOG.md`, push.
+- **Promote to core** when a lesson would help every business, or when it worked in two businesses. Write it here without names, add a dated line to `CHANGELOG.md`.
 - **Never** put a business's name, offer, price, calendar id, tag list, persona or people in this file. If you catch yourself writing one, it belongs in the business file.
 - **A new business** starts from `references/business-template.md` and gets every core rule on day one.

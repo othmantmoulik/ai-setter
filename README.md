@@ -29,7 +29,7 @@ It sells the call, never the program. You or your closer do the selling on the c
 - **Answers in seconds** on SMS, Instagram, Facebook, TikTok, WhatsApp and email.
 - **Asks one question at a time.** Short messages that sound like a person.
 - **Books inside the chat.** When a lead says yes, it offers two open times from your calendar in the same reply.
-- **Keeps your calendar full.** It confirms calls, moves them in the chat, keeps a waitlist and offers freed spots to new leads.
+- **Keeps your calendar full.** It confirms calls, moves them in the chat, keeps a waitlist and offers open spots to people on it.
 - **Follows up on no-shows** with one kind rebook. Miss it twice and they get your lower-cost offer.
 - **Sends non-fits somewhere useful.** They get a link to your lower-cost offer instead of a dead end.
 - **Hands off to a human** when a chat needs one, and tells your team.
@@ -101,7 +101,7 @@ No. It introduces itself as your assistant. If someone really asks whether it's 
 No. It gets the lead on a call. The call is where the sale happens.
 
 **Can I use it if I'm not on GoHighLevel?**
-Yes. See [`other-crms-and-whatsapp.md`](skills/ai-setter/references/other-crms-and-whatsapp.md).
+Yes, the rules stay the same. The live setters run on GoHighLevel and ManyChat. For other CRMs and WhatsApp, [`other-crms-and-whatsapp.md`](skills/ai-setter/references/other-crms-and-whatsapp.md) gives you a plan to check against your tool's own docs.
 
 **What if I want to read every message before it goes out?**
 Use draft mode. The setter writes each reply and a person on your team sends it.

@@ -50,4 +50,4 @@ The setter writes each message itself, in the flow of that chat and in the lead'
 ## 7. Switches
 Three switches: confirm steps, waitlist offers (off / shadow / live) and in-chat moves (off / live). Shadow writes every message it would send and changes nothing. The user reads them, then says go.
 
-Worked examples: one live setter does this over DM + email (2026-12-09), another over SMS + email. Each business file says which.
+Worked examples: one live setter does this over DM + email, another over SMS + email. Each business file says which.

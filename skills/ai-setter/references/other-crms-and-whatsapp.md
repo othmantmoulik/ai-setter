@@ -1,6 +1,6 @@
 # Setters that are not on GoHighLevel
 
-The live setters run on GoHighLevel, ManyChat and Cloudflare. A business on another CRM (for example Pipedrive), or one that wants WhatsApp first, gets the same core rules. What changes is the plumbing. **None of this is built yet (2026-12-10).** Treat each part as a plan to check with the business's own API docs before promising it.
+The live setters run on GoHighLevel, ManyChat and Cloudflare. A business on another CRM (for example Pipedrive), or one that wants WhatsApp first, gets the same core rules. What changes is the plumbing. **None of this has run live yet.** Treat each part as a plan to check with the business's own API docs before promising it.
 
 ## Start with one small slice
 

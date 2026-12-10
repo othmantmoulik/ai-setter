@@ -9,7 +9,7 @@ Run this when a business has no `setter-rules.md` yet. It fills the business fil
 - Read before you ask. If the CRM, website, past DMs or call recordings already answer a question, fill it in and ask the owner to confirm instead of asking from scratch.
 - Never invent a fact to fill a gap. If something is missing, ask.
 
-## Part A: the business (the old kit's 11 questions)
+## Part A: the business
 
 1. What's the business, and who is the ideal client?
 2. What's sold on the call, and what is the call? (length, with who, video or phone)
